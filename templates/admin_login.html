@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Вход администратора</title>
+    <link rel="stylesheet" href="/assets/css/app.css" />
+    <style>
+        body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; }
+        .wrap { display: grid; place-items: center; min-height: 100vh; padding: 16px; }
+        .card { width: 100%; max-width: 420px; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+        .title { margin: 0 0 12px; font-size: 18px; }
+        .input { width: 100%; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 14px; }
+        .actions { display: flex; gap: 8px; margin-top: 12px; justify-content: flex-end; }
+        .btn { background: #111827; color: #fff; padding: 8px 12px; border-radius: 8px; border: none; cursor: pointer; }
+        .msg { font-size: 13px; color: #6b7280; min-height: 18px; margin-top: 6px; }
+    </style>
+    <script nonce="{{ csp_nonce }}">
+        const CSRF_TOKEN = '{{ csrf_token }}';
+    </script>
+</head>
+<body>
+    <div class="wrap">
+        <form class="card" id="loginForm">
+            <h1 class="title">Вход администратора</h1>
+            <input type="password" class="input" id="password" placeholder="Пароль" required />
+            <div class="actions">
+                <button type="submit" class="btn">Войти</button>
+            </div>
+            <div class="msg" id="msg"></div>
+        </form>
+    </div>
+    <script nonce="{{ csp_nonce }}">
+    (function(){
+        const form = document.getElementById('loginForm');
+        const pwd = document.getElementById('password');
+        const msg = document.getElementById('msg');
+        form.addEventListener('submit', function(e){
+            e.preventDefault();
+            msg.textContent = 'Вход...';
+            const body = new URLSearchParams();
+            body.set('password', pwd.value);
+            body.set('csrf_token', CSRF_TOKEN);
+            fetch('/admin/login', { method: 'POST', body, credentials: 'same-origin' })
+                .then(r => r.json())
+                .then(j => {
+                    if (j && j.ok) {
+                        window.location.href = '/admin';
+                    } else {
+                        msg.textContent = (j && j.error) ? j.error : 'Ошибка входа';
+                    }
+                })
+                .catch(() => { msg.textContent = 'Ошибка сети'; });
+        });
+    })();
+    </script>
+</body>
+</html>
+
+

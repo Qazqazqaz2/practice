@@ -1,0 +1,222 @@
+   
+.content-elem {
+    font-family: 'Arial', sans-serif;
+}
+
+.element-atom[field="tn_text_1709080322252"] {
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--color-white);
+    text-align: center;
+}
+
+.content-elem[data-elem-type="text"] .element-atom {
+    font-size: 16px;
+}
+
+.content-group:nth-child(1) {
+    padding-top: 130px;
+    margin-top: 100px;
+}
+
+.group-flex {
+    margin-bottom: 30px;
+    background: none;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.content-block {
+    padding: 50px 0;
+}
+
+h3 {
+    color: var(--color-white);
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+    /* Навигационные блоки */
+.docs-nav-container {
+    background-color: var(--background-dark-grey);
+    padding: 0 20px 20px;
+}
+
+.docs-nav-block {
+    width: 560px;
+    height: 120px;
+    background-color: var(--background-medium-grey);
+    border-radius: 32px;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.docs-nav-block a {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px 40px;
+    text-decoration: none;
+}
+
+.docs-nav-label {
+    font-size: 14px;
+    color: var(--color-white);
+    opacity: 0.5;
+    margin-bottom: 8px;
+}
+
+.docs-nav-title {
+    font-size: 18px !important;
+    color: var(--color-white) !important;
+    line-height: 1.3 !important;
+    font-weight: 600 !important;
+}
+
+/* Скрываем мобильную навигацию на десктопе */
+.mobile-only-nav {
+    display: none;
+}
+
+/* Стили для Tilda-блоков */
+.t396__artboard {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    background-color: var(--background-dark-grey);
+    overflow-x: hidden;
+}
+
+.t396__elem {
+    position: absolute;
+}
+
+.tn-atom {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-width: 0px;
+    border-style: solid;
+}
+
+.js-click-block {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.js-click-block:active {
+    transform: scale(0.98);
+}
+
+/* Улучшенные стили для мобильной навигации */
+@media screen and (max-width: 959px) {
+    /* Показываем мобильную навигацию */
+    .mobile-only-nav {
+        display: block;
+    }
+    
+    /* Скрываем десктопную навигацию */
+    .docs-nav-container {
+        display: none;
+    }
+    
+    /* Корректируем ширину мобильных блоков, чтобы они соответствовали ширине футера */
+    .t396__artboard {
+        padding: 0 20px;
+        height: auto;
+        min-height: 280px;
+    }
+    
+    .t396__elem[data-elem-type="shape"] {
+        width: 100%;
+        max-width: 100%;
+        left: 0 !important;
+    }
+    
+    .t396__elem[data-elem-type="text"] {
+        left: 20px !important;
+        width: calc(100% - 40px) !important;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="width: 580px"] {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+    }
+    
+    /* Улучшаем позиционирование текстовых элементов */
+    .t396__elem[data-elem-type="text"][style*="top: 48px"] {
+        top: 50px !important;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="top: 188px"] {
+        top: 190px !important;
+    }
+}
+
+@media screen and (max-width: 639px) {
+    .t396__artboard {
+        min-height: 320px;
+    }
+    
+    .t396__elem[data-elem-type="shape"] {
+        width: 100%;
+        height: 130px !important;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="width: 580px"] {
+        width: calc(100% - 40px) !important;
+    }
+    
+    .t396__elem[data-elem-type="text"] .tn-atom {
+        display: block;
+        width: 100%;
+        white-space: normal;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .t396__artboard {
+        min-height: 360px; 
+    }
+    
+    .t396__elem[data-elem-type="shape"] {
+        width: 100%;
+        height: 140px !important;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="width: 580px"] {
+        width: calc(100% - 40px) !important;
+    }
+    
+    .t396__elem[data-elem-type="text"] .tn-atom {
+        font-size: 16px;
+        white-space: normal;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="top: 20px"] .tn-atom,
+    .t396__elem[data-elem-type="text"][style*="top: 160px"] .tn-atom {
+        font-size: 12px;
+    }
+    
+    /* Корректируем расстояние для помещения второй кнопки*/
+    .t396__elem[data-elem-type="shape"][style*="top: 140px"] {
+        top: 180px !important;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="top: 160px"] {
+        top: 200px !important;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="top: 188px"] {
+        top: 228px !important;
+    }
+}

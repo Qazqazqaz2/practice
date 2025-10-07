@@ -1,0 +1,20 @@
+.risk-assessment-results .container, .risk-step-card, .advantage-card{
+    min-height: auto;
+    height: auto;
+}
+
+@media screen and (min-width: 1280px) {
+    .advantages{
+        margin: 0 50px;
+    }
+}
+
+.advantages-cards{
+    padding: 0 15px;
+}
+
+@media screen and (max-width: 960px) {
+    .risk-steps-section{
+        padding: 60px 0;
+    }
+}

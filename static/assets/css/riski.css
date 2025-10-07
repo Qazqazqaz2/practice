@@ -1,0 +1,381 @@
+      /* Стили для секции результатов оценки рисков */
+      .risk-assessment-results {
+        padding: 60px 0px;
+        background-color: var(--background-dark-grey);
+      }
+      
+      .risk-assessment-results .container {
+        max-width: 1200px;
+        min-height: 550px;
+        margin: 0 auto;
+        padding: 0 15px;
+      }
+
+      
+      .section-title {
+        color: var(--color-white);
+        font-size: 40px;
+        font-weight: 600;
+        text-align: center;
+        margin-bottom: 50px;
+        line-height: 1.35;
+      }
+      
+      .risk-blocks {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      
+      .risk-block {
+        width: 100%;
+        background-color: var(--background-medium-grey);
+        border-radius: 20px;
+        padding: 20px;
+        position: relative;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      
+      .risk-block:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      }
+      
+      .risk-content {
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+      }
+      
+      .risk-title {
+        flex: 1;
+        min-width: 300px;
+        max-width: 360px;
+        color: var(--color-white);
+        font-size: 24px;
+        font-weight: 600;
+        line-height: 1.35;
+      }
+      
+      .title-wrapper {
+        flex: 1;
+        min-width: 300px;
+        max-width: 360px;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .risk-footnote {
+        color: var(--color-white);
+        font-size: 14px;
+        line-height: 1.35;
+        opacity: 0.6;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        padding-left: 0;
+      }
+      
+      .risk-description {
+        flex: 2;
+        color: var(--color-white);
+        font-size: 16px;
+        line-height: 1.5;
+        opacity: 0.8;
+      }
+      
+      /* Адаптивность */
+      @media screen and (max-width: 959px) {
+        .risk-content {
+          flex-direction: column;
+          gap: 15px;
+        }
+        
+        .risk-title {
+          max-width: 100%;
+        }
+        
+        .risk-footnote {
+          padding-left: 0;
+          margin-bottom: 10px;
+        }
+      }
+      
+      @media screen and (max-width: 639px) {
+        .section-title {
+          font-size: 32px;
+        }
+        
+        .risk-title {
+          font-size: 20px;
+        }
+        
+        .risk-description {
+          font-size: 14px;
+        }
+      }
+    /* Стили для секции ключевых этапов оценки рисков */
+    .risk-steps-section {
+      padding: 60px 20px;
+      background-color: var(--background-dark-grey);
+    }
+    
+    .risk-steps-section .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .risk-steps-title {
+      color: var(--color-white);
+      font-size: 40px;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 50px;
+      line-height: 1.35;
+    }
+    
+    .risk-steps-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    
+    .risk-step-card {
+      background-color: var(--background-medium-grey);
+      border-radius: 20px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      min-height: 254px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .risk-step-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+    
+    .risk-step-icon {
+      margin-bottom: 20px;
+    }
+    
+    .icon-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--accent-green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .icon-circle img {
+      width: 24px;
+      height: 24px;
+    }
+    
+    .risk-step-content {
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    
+    .risk-step-label {
+      color: var(--color-white);
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      line-height: 1.35;
+    }
+    
+    .risk-step-text {
+      color: var(--color-white);
+      font-size: 16px;
+      line-height: 1.5;
+      opacity: 0.8;
+    }
+    
+    /* Адаптивность */
+    @media screen and (max-width: 959px) {
+      .risk-steps-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .risk-steps-title {
+        font-size: 32px;
+      }
+    }
+    
+    @media screen and (max-width: 639px) {
+      .risk-steps-title {
+        font-size: 28px;
+      }
+      
+      .risk-step-label {
+        font-size: 18px;
+      }
+      
+      .risk-step-text {
+        font-size: 14px;
+      }
+      
+      .risk-step-card {
+        min-height: 280px;
+      }
+    }
+    
+    @media screen and (max-width: 479px) {
+      .risk-steps-section {
+        padding: 40px 15px;
+      }
+      
+      .risk-step-card {
+        min-height: 320px;
+      }
+    }
+
+    .programs-section {
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.advantages-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.advantage-card {
+    flex: 1 1 calc(33.333% - 20px);
+    min-width: 300px;
+    height: 202px;
+    background-color: var(--background-medium-grey);
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.advantage-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-white);
+    line-height: 1.35;
+}
+    /* Адаптив для десктопа 960-1199px */
+    @media screen and (max-width: 1199px) {
+      .help-form-section {
+        padding: 40px 30px;
+        margin: 0 20px;
+      }
+      .help-content {
+        min-height: 503px;
+      }
+      .help-form {
+        max-width: 520px;
+      }
+      .help-image {
+        width: 720px;
+        right: -100px;
+      }
+      .form-row {
+        flex-direction: column;
+      }
+      button[type="submit"] {
+        width: 100%;
+      }
+      .form-group{
+        width: 52%;
+      }
+    }
+
+    /* Адаптив для планшетов 640-959px */
+    @media screen and (max-width: 959px) {
+      .help-form-section {
+        margin: 0 15px;
+      }
+      .help-content {
+        min-height: 533px;
+      }
+      .help-form {
+        max-width: 300px;
+      }
+      .help-image {
+        width: 608px;
+        right: -150px;
+      }
+      h2 {
+        font-size: 32px;
+        max-width: 586px;
+      }
+      p {
+        font-size: 16px;
+        max-width: 333px;
+      }
+    }
+
+    /* Адаптив для малых планшетов 480-639px */
+    @media screen and (max-width: 639px) {
+      .help-form-section {
+        margin: 0 10px;
+      }
+      .help-content {
+        min-height: 920px;
+      }
+      .help-form {
+        max-width: 420px;
+      }
+      .help-image {
+        position: relative;
+        width: 100%;
+        right: 0;
+        bottom: -30px;
+        margin-top: 30px;
+      }
+      .help-badge {
+        padding: 8px 15px;
+      }
+    }
+
+    /* Адаптив для мобильных 360-479px */
+    @media screen and (max-width: 479px) {
+      .help-form-section {
+        margin: 0 10px;
+        padding: 20px 15px;
+        border-radius: 8px;
+      }
+      .help-content {
+        min-height: 891px;
+      }
+      .help-form {
+        max-width: 330px;
+      }
+      h2 {
+        font-size: 28px;
+        max-width: 330px;
+        margin: 20px 0 15px;
+      }
+      p {
+        font-size: 14px;
+        max-width: 330px;
+      }
+      .help-badge {
+        padding: 6px 12px;
+      }
+      .help-badge span {
+        font-size: 14px;
+      }
+      .help-image img {
+        max-width: 582px;
+        margin-left: -222px;
+      }
+    }
+  
+@media screen and (max-width: 1199px) {
+  .risk-assessment-results .container {
+    max-width: 960px;
+  }
+}

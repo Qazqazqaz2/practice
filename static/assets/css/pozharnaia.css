@@ -1,0 +1,614 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+body {
+    font-size: 16px;
+    line-height: 1.35;
+    background-color: var(--background-dark-grey);
+    color: var(--color-white);
+}
+
+.t-records {
+    margin-top: 76px;
+}
+
+@media screen and (max-width: 959px) {
+    .t-records {
+        margin-top: 61px;
+    }
+}
+
+/* Верхний блок */
+.hero-section {
+    background-color: var(--background-dark-grey);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 88px 20px 0;
+}
+
+.hero-title {
+    color: var(--color-white);
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 50px;
+    line-height: 1.35;
+}
+
+/* Программы охраны труда */
+.programs-section {
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.programs-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto 50px;
+}
+
+.program-card {
+    width: 570px;
+    height: 370px;
+    background-color: var(--background-medium-grey);
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.program-card .badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 106px;
+    height: 42px;
+    z-index: 3;
+}
+
+.program-card .badge-bg {
+    width: 100%;
+    height: 100%;
+    background-color: var(--background-light-transparent-30);
+    border-radius: 12px;
+}
+
+.program-card .badge-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--color-white);
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.program-card-content {
+    margin-top: 62px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.program-card-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-white);
+    z-index: 3;
+    margin: 0;
+}
+
+.program-card-text {
+    font-size: 16px;
+    line-height: 1.35;
+    color: var(--color-white);
+    opacity: 0.7;
+    z-index: 3;
+    margin: 0;
+}
+
+.program-card-button {
+    width: 185px;
+    height: 41px;
+    background-color: var(--color-white);
+    border-radius: 12px;
+    text-align: center;
+    line-height: 41px;
+    color: var(--accent-green);
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    z-index: 3;
+    margin-top: auto;
+}
+
+.program-card-button:hover {
+    background-color: var(--accent-green);
+    color: var(--color-white);
+}
+
+/* Преимущества курса */
+.advantages-title {
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 50px;
+    color: var(--color-white);
+    width: 100%;
+    max-width: 1200px;
+}
+
+.advantages-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.advantage-card {
+    width: 373px;
+    height: 202px;
+    background-color: var(--background-medium-grey);
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.advantage-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-white);
+    line-height: 1.35;
+}
+
+/* Форма помощи */
+.help-form-section {
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.help-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px;
+    border-radius: 12px;
+    background-color: var(--accent-green);
+    width: 100%;
+}
+
+.help-content {
+    position: relative;
+    min-height: 420px;
+}
+
+.help-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--accent-green-light-transparent-10);
+    border-radius: 12px;
+    padding: 10px 20px;
+}
+
+.help-badge img {
+    width: 24px;
+    height: 24px;
+}
+
+.help-badge span {
+    color: var(--color-white);
+    font-size: 16px;
+}
+
+.help-title {
+    color: var(--color-white);
+    font-size: 40px;
+    font-weight: 600;
+    margin: 30px 0 20px;
+    max-width: 909px;
+}
+
+.help-text {
+    color: var(--color-white);
+    font-size: 18px;
+    max-width: 544px;
+    margin-bottom: 40px;
+    opacity: 0.8;
+}
+
+.help-form {
+    max-width: 845px;
+}
+
+.form-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1;
+}
+
+.phone-input {
+    position: relative;
+}
+
+.phone-prefix {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.phone-prefix .code {
+    color: var(--color-white);
+}
+
+.form-input {
+    width: 100%;
+    height: 42px;
+    background: var(--accent-green-lighter);
+    border: 1px solid var(--color-white);
+    border-radius: 12px;
+    padding: 0 15px;
+    color: var(--color-white);
+    font-size: 16px;
+}
+
+.form-input.phone {
+    padding-left: 40px;
+}
+
+.form-button {
+    width: 217px;
+    height: 42px;
+    background: var(--color-white);
+    border: none;
+    border-radius: 12px;
+    color: var(--accent-green);
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.form-disclaimer {
+    color: var(--accent-green-lightest);
+    font-size: 13px;
+}
+
+.help-image {
+    position: absolute;
+    right: -20px;
+    bottom: -50px;
+    width: 480px;
+}
+
+.help-image img {
+    width: 100%;
+    height: auto;
+}
+
+/* Стили для модального окна */
+.modal-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--background-dark-transparent-70);
+}
+
+.modal {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    background-color: var(--background-dark-grey);
+    border-radius: 10px;
+    padding: 40px;
+    z-index: 10000;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 30px;
+    height: 30px;
+    background: none;
+    border: none;
+    font-size: 30px;
+    color: var(--color-white);
+    cursor: pointer;
+}
+
+.modal-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--color-white);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.modal-text {
+    font-size: 16px;
+    color: var(--color-white);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.modal-form {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.modal-form .form-group {
+    margin-bottom: 20px;
+}
+
+.modal-form .form-group label {
+    display: block;
+    font-size: 16px;
+    color: var(--color-white);
+    margin-bottom: 8px;
+}
+
+.modal-form .form-group input {
+    width: 100%;
+    height: 42px;
+    background-color: var(--background-medium-grey);
+    border: 1px solid var(--border-light-grey);
+    border-radius: 12px;
+    padding: 0 15px;
+    color: var(--color-white);
+}
+
+.modal-form .form-group input::placeholder {
+    color: var(--text-light-transparent-50);
+}
+
+.modal-button {
+    display: block;
+    width: 100%;
+    height: 42px;
+    background-color: var(--accent-green);
+    border: none;
+    border-radius: 12px;
+    color: var(--color-white);
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.modal-disclaimer {
+    font-size: 13px;
+    color: var(--color-white);
+    text-align: center;
+}
+
+.modal-disclaimer a {
+    color: var(--color-white);
+}
+
+/* Показать модальное окно */
+:target {
+    display: flex !important;
+}
+
+/* Адаптивная верстка */
+@media screen and (max-width: 1199px) {
+    .program-card {
+        width: 460px;
+        height: 394px;
+    }
+    
+    .program-card-content {
+        gap: 15px;
+    }
+}
+
+@media screen and (max-width: 959px) {
+    .hero-section {
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        padding: 67px 20px 50px;
+    }
+    
+    .program-card {
+        width: 100%;
+        max-width: 620px;
+        height: auto;
+        min-height: 350px;
+    }
+    
+    .program-card-content {
+        gap: 12px;
+        padding-bottom: 70px; /* Место для кнопки */
+    }
+    
+    .program-card-button {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+    }
+    
+    .advantage-card {
+        width: 100%;
+        max-width: 620px;
+        height: auto;
+        min-height: 148px;
+    }
+    
+    .form-row {
+        flex-direction: column;
+    }
+    
+    .form-button {
+        width: 100%;
+    }
+    
+    .help-image {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        width: 100%;
+        max-width: 480px;
+        margin: 30px auto 0;
+    }
+    
+    .help-container {
+        padding: 30px 20px;
+    }
+    
+    .modal {
+        width: 90%;
+        padding: 30px 20px;
+    }
+}
+
+@media screen and (max-width: 639px) {
+    .hero-title, .advantages-title {
+        font-size: 30px;
+    }
+    
+    .program-card {
+        width: 100%;
+        max-width: 460px;
+        height: auto;
+        min-height: 348px;
+    }
+    
+    .program-card-title {
+        font-size: 18px;
+    }
+    
+    .program-card-text {
+        font-size: 14px;
+    }
+    
+    .program-card-content {
+        gap: 10px;
+    }
+    
+    .advantage-card {
+        width: 100%;
+        max-width: 460px;
+        height: auto;
+        min-height: 136px;
+    }
+    
+    .advantage-text {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .hero-section {
+        padding: 96px 10px 50px;
+    }
+    
+    .hero-title {
+        font-size: 26px;
+    }
+    
+    .program-card {
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+        min-height: 405px;
+    }
+    
+    .program-card-content {
+        gap: 15px;
+    }
+    
+    .program-card-title {
+        margin-bottom: 12px;
+    }
+    
+    .program-card-button {
+        margin-top: 15px;
+    }
+    
+    .advantage-card {
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+        min-height: 184px;
+    }
+    
+    .modal-title {
+        font-size: 20px;
+    }
+    
+    .modal-text {
+        font-size: 14px;
+    }
+    
+    .modal-form .form-group label {
+        font-size: 14px;
+    }
+    
+    .modal-button {
+        height: 46px;
+    }
+    
+    .programs-cards {
+        gap: 15px;
+    }
+}
+
+/* Фиксируем программу 3, чтобы ее размер не был задан жестко в HTML */
+.program-card.wide {
+    width: 620px; 
+    height: auto;
+    min-height: 450px;
+}
+
+@media screen and (max-width: 959px) {
+    .program-card.wide {
+        width: 100%;
+        max-width: 620px;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .program-card.wide {
+        max-width: 340px;
+    }
+}

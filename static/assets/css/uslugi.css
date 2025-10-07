@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+body {
+    font-size: 16px;
+    line-height: 1.35;
+    background-color: var(--background-dark-grey);
+    color: var(--color-white);
+}
+
+a {
+    text-decoration: none !important;
+}
+
+/* Новый подход - использовать совершенно новые классы */
+.custom-heading {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28px;
+    color: var(--color-white);
+    margin: 0;
+    padding: 0;
+    border: none;
+    transform: none;
+    text-shadow: none;
+    display: block;
+    width: 100%;
+}
+
+.big-text {
+    font-family: 'Roboto', Arial, sans-serif !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    line-height: 28px !important;
+    color: var(--color-white) !important;
+    text-decoration: none !important;
+    text-transform: none !important;
+    text-shadow: none !important;
+    letter-spacing: normal !important;
+    word-spacing: normal !important;
+}
+
+.custom-container {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Стили для ссылок в карточках программ */
+.program-card-link {
+    text-decoration: none !important;
+    color: inherit !important;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.programs-cards .program-card .program-card-content .program-card-title,
+.program-card-title,
+.large-title {
+    font-size: 24px !important;
+    line-height: 28px !important;
+    font-weight: 700 !important;
+    color: var(--color-white) !important;
+    margin: 0 !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    word-spacing: normal !important;
+    text-rendering: auto !important;
+}
+
+.program-card-link:hover,
+.program-card-link:focus,
+.program-card-link:active {
+    text-decoration: none !important;
+    color: inherit !important;
+}
+
+.t-records {
+    margin-top: 76px;
+}
+
+@media screen and (max-width: 959px) {
+    .t-records {
+        margin-top: 61px;
+    }
+}
+
+/* Верхний блок */
+.hero-section {
+    background-color: var(--background-dark-grey);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 58px 20px 0;
+}
+
+.hero-title {
+    color: var(--color-white);
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 50px;
+    line-height: 1.35;
+}
+
+/* Программы охраны труда */
+.programs-section {
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.programs-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto 20px;
+}
+
+.program-card {
+    width: 570px;
+    height: 370px;
+    background-color: var(--background-medium-grey);
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.program-card .badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 106px;
+    height: 42px;
+    z-index: 3;
+}
+
+.program-card .badge-bg {
+    width: 100%;
+    height: 100%;
+    background-color: var(--background-light-transparent-30);
+    border-radius: 12px;
+}
+
+.program-card .badge-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--color-white);
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.program-card-content {
+    margin-top: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 2;
+    font-size: 24px !important; /* Увеличиваем размер шрифта */
+    line-height: 28px !important; /* Увеличиваем межстрочный интервал */
+    font-weight: 700 !important; /* Жирность */
+    color: var(--color-white) !important; /* Цвет текста */
+    font-family: 'Roboto', Arial, sans-serif !important; /* Шрифт */
+}
+
+.program-card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--accent-green);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+} 
+
+@media (max-width: 959px) {
+    .programs-cards {
+        gap: 20px;
+      }
+      
+      .program-card {
+        width: 90%;
+        min-height: 280px;
+        padding: 20px;
+      }
+  }
+  
+  @media (max-width: 639px) {
+    .program-card-link{
+        font-size: 24px;
+        top: 65px;
+        left: 20px;
+      }
+  }
+  
+  @media (max-width: 479px) {
+    .program-card-link{
+      font-size: 24px;
+      top: 65px;
+      left: 20px;
+    }
+  } 
+
+.advantage-card {
+    width: 373px;
+    height: auto;
+    min-height: 320px;
+    background-color: var(--background-medium-grey);
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+}
+.card-title{
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 20px 0 10px;
+}
+.card-text{
+    font-size: 16px;
+    line-height: 1.35;
+    color: #ffffff;
+    opacity: 0.8;
+    padding-top: 40px;
+}
+.advantage-cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.advantage-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+

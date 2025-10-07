@@ -1,0 +1,722 @@
+@media screen and (max-width: 1199px) {
+    .hero-section {
+        height: 709px;
+    }
+
+
+    .hero-green-block {
+        width: 460px;
+        height: 521px;
+    }
+
+    .hero-image-block {
+        display: none;
+    }
+
+    .hero-title {
+        width: 432px;
+    }
+
+    .hero-text {
+        width: 420px;
+    }
+
+    .training-card {
+        width: 220px;
+    }
+
+    .selection-image {
+        max-width: 400px;
+    }
+
+    .help-content{
+        max-width: 925px;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 959px) {
+    .hero-section {
+        height: 1108px;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 67px;
+    }
+    
+    .hero-green-block {
+        width: 620px;
+        height: 450px;
+        margin-right: 0;
+        margin-bottom: 40px;
+    }
+    
+    .hero-image-block {
+        width: 620px;
+        height: 450px;
+    }
+
+    .training-grid {
+        justify-content: center;
+    }
+
+    .training-card {
+        width: 300px;
+    }
+
+    .selection-container {
+        height: 533px;
+    }
+
+    .selection-form {
+        flex-direction: column;
+    }
+
+    .selection-button {
+        width: 100%;
+    }
+
+    .selection-image {
+        position: relative;
+        display: block;
+        margin: 30px auto 0;
+        max-width: 90%;
+    }
+}
+
+@media screen and (max-width: 639px) {
+    .hero-title {
+        font-size: 30px;
+    }
+
+    .training-title {
+        font-size: 30px;
+    }
+
+    .training-card {
+        width: 220px;
+    }
+
+    .selection-title {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .hero-section {
+        height: 1108px;
+        padding: 96px 10px 0;
+    }
+
+    .hero-green-block {
+        width: 360px;
+        height: 450px;
+    }
+
+    .hero-image-block {
+        width: 360px;
+        height: 400px;
+    }
+
+    .hero-title {
+        width: 320px;
+        font-size: 28px;
+    }
+
+    .hero-text {
+        width: 320px;
+    }
+
+    .hero-button {
+        width: 320px;
+    }
+
+    .training-title {
+        font-size: 25px;
+    }
+
+    .training-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .training-card {
+        width: 340px;
+    }
+
+    .selection-badge {
+        width: 290px;
+    }
+
+    .selection-title {
+        font-size: 30px;
+    }
+}
+
+.help-badge-bg {
+    width: 100%;
+    height: 100%;
+    background-color: var(--background-light-transparent-30);
+    border-radius: 12px;
+    padding: 10px;
+}
+/* Форма помощи */
+.help-form-section {
+    padding: 60px 0 40px;
+    background-color: var(--background-dark-grey);
+}
+
+#help-form{
+    scroll-margin-top: 70px;
+  }
+
+.help-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.help-content {
+    position: relative;
+    min-height: 420px;
+    background-color: var(--accent-green);
+    border-radius: 20px;
+    padding: 40px;
+    overflow: hidden;
+}
+
+.help-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--background-light-transparent-10);
+    border-radius: 12px;
+    padding: 10px 15px;
+}
+
+.help-badge img {
+    width: 24px;
+    height: 24px;
+}
+
+.help-badge span {
+    color: var(--color-white);
+    font-size: 16px;
+}
+
+.help-title {
+    color: var(--color-white);
+    font-size: 40px;
+    font-weight: 600;
+    margin: 30px 0 20px;
+    max-width: 909px;
+}
+
+.help-text {
+    color: var(--color-white);
+    font-size: 18px;
+    max-width: 544px;
+    margin-bottom: 40px;
+    opacity: 0.8;
+}
+
+.help-form {
+    max-width: 845px;
+}
+
+.form-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1;
+}
+
+.phone-input {
+    position: relative;
+    overflow: visible !important;
+}
+
+.phone-prefix {
+    position: absolute;
+    left: 2px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    z-index: 5;
+    pointer-events: none;
+    width: 70px;
+}
+
+.country-selector {
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+    overflow: visible !important;
+    pointer-events: auto;
+}
+
+.current-country {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 6px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.current-country:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.country-flag {
+    width: 20px;
+    height: 15px;
+    border-radius: 2px;
+    object-fit: cover;
+}
+
+.country-code {
+    font-size: 14px;
+    color: var(--color-white);
+    font-weight: normal;
+}
+
+.dropdown-arrow {
+    font-size: 8px;
+    color: var(--color-white);
+    transition: transform 0.2s;
+}
+
+.country-list {
+    position: absolute;
+    left: 0;
+    top: 100%;
+    width: 260px;
+    max-height: 220px;
+    overflow-y: auto;
+    background-color: var(--background-dark-grey);
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 100;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity 0.2s, visibility 0.2s, transform 0.2s;
+    margin-top: 8px;
+}
+
+.country-list.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.country-item {
+    display: list-item;
+    align-items: center;
+    padding: 10px 12px;
+    gap: 10px;
+    transition: background-color 0.2s;
+}
+
+.country-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.country-item.selected {
+    background-color: rgba(132, 168, 70, 0.2);
+}
+
+.country-name {
+    color: var(--color-white);
+    font-size: 14px;
+    flex-grow: 1;
+}
+
+.country-dial-code {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 13px;
+}
+
+.form-input.phone {
+    padding-left: 80px;
+}
+
+/* Стилизация скроллбара для выпадающего списка */
+.country-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.country-list::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 3px;
+}
+
+.country-list::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+}
+
+.country-list::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+@media screen and (max-width: 479px) {
+    .country-list {
+        left: -10px;
+        width: 240px;
+    }
+    
+    .country-name {
+        font-size: 13px;
+    }
+}
+
+.form-button {
+    width: 217px;
+    height: 42px;
+    background: var(--color-white);
+    border: none;
+    border-radius: 12px;
+    color: var(--accent-green);
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.form-disclaimer {
+    color: var(--color-light-green);
+    font-size: 13px;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.help-image {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 300px;
+    z-index: 1;
+}
+
+.help-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: -5px;
+}
+
+@media screen and (max-width: 1199px) {
+    .help-image {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 959px) {
+    .form-row {
+        flex-direction: column;
+    }
+    
+    .form-button {
+        width: 100%;
+    }
+    
+    .help-image {
+        display: none;
+    }
+    
+    .help-content {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 639px) {
+    .help-form-section {
+        padding: 40px 0 30px;
+    }
+    
+    .help-content {
+        padding: 20px;
+    }
+}
+
+/* Стили для модального окна */
+.modal-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    background-color: var(--background-dark-grey);
+    border-radius: 10px;
+    padding: 40px;
+    z-index: 10000;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 30px;
+    height: 30px;
+    background: none;
+    border: none;
+    font-size: 30px;
+    color: var(--color-white);
+    cursor: pointer;
+}
+
+.modal-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--color-white);
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.modal-text {
+    font-size: 16px;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.modal-form {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 42px;
+    background-color: #6f6f6f;
+    border: 1px solid #c9c9c9;
+    border-radius: 12px;
+    padding: 0 15px;
+    color: #ffffff;
+}
+
+.form-group input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.modal-button {
+    display: block;
+    width: 100%;
+    height: 42px;
+    background-color: #84a846;
+    border: none;
+    border-radius: 12px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.modal-disclaimer {
+    font-size: 13px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.modal-disclaimer a {
+    color: #ffffff;
+}
+
+/* Стили для селектора стран */
+.country-selector {
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+}
+
+.current-country {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 6px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.t-input-phonemask__select {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 4px 6px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+    pointer-events: auto;
+}
+
+.t-input-phonemask__select:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.t-input-phonemask__select-flag {
+    width: 20px;
+    height: 15px;
+    border-radius: 2px;
+    background-size: cover;
+    margin-right: 5px;
+}
+
+.t-input-phonemask__select-flag[data-phonemask-flag="ru"] {
+    background-image: url(https://flagcdn.com/w20/ru.png);
+}
+
+.t-input-phonemask__select-triangle {
+    width: 0;
+    height: 0;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 5px solid #fff;
+    margin: 0 5px;
+    opacity: 0.7;
+}
+
+.t-input-phonemask__select-code {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.t-input-phonemask__options-wrap {
+    position: absolute;
+    top: 100%;
+    left: -10px;
+    background-color: var(--background-dark-grey);
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 1000000;
+    display: none;
+    max-height: 220px;
+    width: 260px;
+    overflow-y: auto;
+    margin-top: 8px;
+}
+
+.t-input-phonemask__options-wrap_open {
+    display: block !important;
+}
+
+.t-input-phonemask__options-item {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    background-color: var(--background-dark-grey);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.t-input-phonemask__options-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.t-input-phonemask__options-name {
+    color: #ffffff !important;
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 170px;
+}
+
+.t-input-phonemask__options-right {
+    display: flex !important;
+    align-items: center;
+    gap: 5px;
+}
+
+.t-input-phonemask__options-code {
+    color: rgba(255, 255, 255, 0.7) !important;
+    font-size: 13px;
+}
+
+/* Добавляем правила для отладки */
+.t-input-phonemask__options-flag {
+    width: 20px !important;
+    height: 15px !important;
+    background-size: cover !important;
+    border-radius: 2px !important;
+    display: block !important;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.t-input-phonemask__options-flag_ru {
+    background-image: url(https://flagcdn.com/w20/ru.png);
+}
+
+.t-input-phonemask__options-flag_by {
+    background-image: url(https://flagcdn.com/w20/by.png);
+}
+
+.t-input-phonemask__options-flag_ua {
+    background-image: url(https://flagcdn.com/w20/ua.png);
+}
+
+.t-input-phonemask__options-flag_kz {
+    background-image: url(https://flagcdn.com/w20/kz.png);
+}
+
+.t-input-phonemask__options-flag_us {
+    background-image: url(https://flagcdn.com/w20/us.png);
+}
+
+.t-input-phonemask__options-flag_de {
+    background-image: url(https://flagcdn.com/w20/de.png);
+}
+
+.phone-input input {
+    padding-left: 72px !important;
+    position: relative;
+    z-index: 1;
+}
+
+/* Специфичное правило для видимости контента */
+.phone-input, .country-selector, .t-input-phonemask__select, 
+.t-input-phonemask__options-wrap, .t-input-phonemask__options-item, 
+.t-input-phonemask__options-name, .t-input-phonemask__options-right {
+    overflow: visible !important;
+}

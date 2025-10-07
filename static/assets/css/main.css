@@ -1,0 +1,801 @@
+:root {
+    --color-white: #ffffff;
+    --color-black: #000000;
+    --color-danger: red;
+    --color-grey-text-light: #6c757d;
+    --color-grey-text-dark: #555555;
+    --color-light-grey: #f0f0f0;
+    --color-silver: #c5c5c5;
+
+    --background-dark-grey: #47545B;
+    --background-medium-grey: #86b1da;
+    --background-very-dark: #4da3c5;
+    --background-danger: #f1efad;
+    --background-danger-hover: #D9D43B;
+    --background-light-grey: #f9f9f9;
+    --background-darker: #2a2b2a;
+    --background-darkish: #434443;
+    --background-medium-light: #5a5c5a;
+
+    --accent-green: #4da3c5;
+    --accent-green-lighter: #86b1da;
+    --accent-green-lightest: #b0e2e2;
+
+    --border-light-grey: #c9c9c9;
+    
+    --background-light-transparent-30: rgba(255, 255, 255, 0.3);
+    --accent-green-light-transparent-10: rgba(169, 194, 125, 0.1);
+    --background-dark-transparent-70: rgba(0, 0, 0, 0.7);
+    --text-light-transparent-50: rgba(255, 255, 255, 0.5);
+    --shadow-dark-20: rgba(0, 0, 0, 0.2);
+}
+
+.main-content {
+    font-family: 'Roboto', Arial, sans-serif;
+    color: var(--color-white);
+  }
+  
+  p{
+    color: var(--color-white);
+  }
+  /* Стили для блока с предложением обучения */
+  .training-offer {
+    background-color: var(--background-dark-grey);
+    padding: 50px 0;
+    margin-top: 40px;
+  }
+  
+  .offer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: stretch;
+    padding: 0 15px;
+  }
+  
+  .offer-card {
+    background-color: var(--accent-green);
+    border-radius: 20px;
+    width: calc((150% - 20px) / 2);
+    aspect-ratio: 2 / 1;
+    padding: 40px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .offer-content {
+    position: relative;
+  }
+  
+  .offer-badge {
+    background-color: var(--background-light-transparent-30);
+    border-radius: 12px;
+    padding: 10px 15px;
+    display: inline-block;
+    margin-bottom: 30px;
+  }
+  
+  .offer-badge span {
+    font-size: 16px;
+    line-height: 1.35;
+  }
+  
+  .offer-content h2 {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.17;
+    margin-bottom: 20px;
+  }
+  
+  .offer-content p {
+    font-size: 16px;
+    line-height: 1.35;
+    margin-bottom: 30px;
+  }
+  
+  .offer-button {
+    background-color: var(--color-white);
+    color: var(--accent-green);
+    border-radius: 12px;
+    padding: 10px 30px;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    margin-top: 200px;
+  }
+  
+  .offer-button:hover {
+    transform: scale(0.98);
+  }
+  
+  .offer-image {
+    width: calc((50% - 20px) / 2);
+    aspect-ratio: 1 / 2;
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  
+  .offer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  /* Стили для попап формы */
+  .popup-form {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--background-dark-transparent-70);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .popup-container {
+    background-color: var(--background-dark-grey);
+    border-radius: 20px;
+    max-width: 500px;
+    width: 90%;
+    padding: 30px;
+    position: relative;
+  }
+
+  .popup-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: var(--color-white);
+    font-size: 30px;
+    cursor: pointer;
+  }
+  
+  .popup-content h3 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .popup-content p {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+  
+  .price-form .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .price-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+  }
+  
+  .price-form input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: 1px solid var(--border-light-grey);
+    background-color: var(--background-medium-grey);
+    color: var(--color-white);
+    box-sizing: border-box;
+  }
+  
+  .phone-input {
+    display: flex;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  
+  .phone-prefix {
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    background-color: var(--background-medium-grey);
+    border: 1px solid var(--border-light-grey);
+    border-right: none;
+    border-radius: 12px 0 0 12px;
+  }
+  
+  .phone-prefix .flag {
+    width: 18px;
+    height: 13px;
+    background-color: var(--color-silver);
+    margin-right: 8px;
+  }
+  
+  .phone-prefix .code {
+    margin-left: 10px;
+  }
+  
+  .price-form input[type="tel"] {
+    border-radius: 0 12px 12px 0;
+  }
+  
+  .submit-button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--accent-green);
+    color: var(--color-white);
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+  }
+  
+  .form-footer {
+    font-size: 12px;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .form-footer a {
+    color: var(--color-white);
+    text-decoration: underline;
+  }
+  
+  /* Добавленный стиль для переноса текста в дисклеймере */
+  .form-disclaimer {
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+  
+  /* Стили для блока преимуществ */
+  .advantages {
+    background-color: var(--background-dark-grey);
+    padding: 50px 0;
+  }
+
+  .advantages-title {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.35;
+    margin-bottom: 50px;
+  }
+  
+  .advantage-cards {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0 15px;
+  }
+  
+  .advantage-card {
+    width: 31%;
+    position: relative;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  
+  .card-bg {
+    height: 250px;
+    border-radius: 20px;
+  }
+  
+  .card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--accent-green);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 20px;
+  }
+  
+  .advantage-card:hover .card-overlay {
+    opacity: 1;
+  }
+  
+  .card-icon {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 44px;
+    height: 44px;
+  }
+  
+  .icon-bg {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background-color: var(--accent-green);
+    position: absolute;
+  }
+  
+  .card-icon img {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 24px;
+    height: 24px;
+  }
+  
+  .card-title {
+    position: absolute;
+    top: 80px;
+    left: 20px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.35;
+    width: 80%;
+  }
+
+  .card-text {
+    position: absolute;
+    top: 120px;
+    left: 20px;
+    font-size: 16px;
+    line-height: 1.35;
+    opacity: 0.7;
+    width: 80%;
+  }
+  
+  /* Адаптивные стили */
+  @media (max-width: 1199px) {
+    .offer-card {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    
+    .offer-image {
+      display: none;
+    }
+    
+    .advantages{
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .advantage-card {
+      width: 48%;
+    }
+    .advantages-title{
+      width: 85%;
+      margin: 0 auto 50px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .offer-content h2 {
+      font-size: 30px;
+    }
+    
+    .advantages-title {
+      font-size: 30px;
+    }
+    
+    .advantage-card {
+      width: 100%;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .offer-card {
+      padding: 15px;
+    }
+    
+    .offer-content h2 {
+      font-size: 24px;
+    }
+    
+    .offer-content p {
+      font-size: 14px;
+    }
+    
+    .advantages-title {
+      font-size: 24px;
+    }
+    
+    .card-title {
+      font-size: 18px;
+    }
+    
+    .card-text {
+      font-size: 14px;
+    }
+  }
+
+/* Общие стили для кнопок сервисов */
+.service-button:hover {
+  background-color: var(--accent-green) !important;
+  color: var(--color-white) !important;
+}
+
+
+.services-container{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.services-section{
+  background-color: var(--background-dark-grey);
+  padding: 50px 0;
+}
+
+.services-title{
+  text-align: center;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-bottom: 50px;
+}
+
+.services-grid{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.service-card{
+  width: 48%;
+  margin-bottom: 30px;
+  background-color: var(--background-medium-grey);
+  border-radius: 20px;
+  padding: 30px;
+  box-sizing: border-box;
+  position: relative
+}
+
+.service-badge{
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: var(--background-dark-grey);
+  border-radius: 12px;
+  padding: 8px 15px;
+}
+
+.service-badge span{
+  color: var(--color-white);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.35;
+  font-family: 'Roboto', Arial, sans-serif
+}
+
+.service-title{
+  color: var(--color-white);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-top: 60px;
+  margin-bottom: 20px;
+}
+
+.service-description{
+  color: var(--color-white);
+  font-size: 16px;
+  line-height: 1.35;
+  opacity: 0.7;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5);
+}
+
+.service-button{
+  display: inline-block;
+  background-color: var(--color-white);
+  color: var(--color-grey-text-dark);
+  font-size: 18px;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-weight: 600;
+  padding: 10px 30px;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+
+@media (max-width: 1199px) {
+  .services-container{
+    max-width: 960px;
+    margin: 0 auto;
+  }
+}
+
+/* Адаптивные стили для новой секции */
+@media (max-width: 1024px) {
+  .service-card {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-title {
+    font-size: 30px !important;
+  }
+  
+  .service-title {
+    font-size: 18px !important;
+  }
+  
+  .service-description {
+    font-size: 14px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-title {
+    font-size: 24px !important;
+  }
+  
+  .service-badge, .service-badge-count {
+    padding: 5px 10px !important;
+    font-size: 14px !important;
+  }
+  
+  .service-button {
+    padding: 8px 15px !important;
+    font-size: 16px !important;
+  }
+}
+
+
+.menu-with-submenu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mobile-dropdown-icon {
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+  position: relative;
+  margin-right: 5px;
+}
+
+.mobile-dropdown-icon:after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  display: inline-block;
+  transform: rotate(45deg);
+  transition: transform 0.3s ease;
+}
+
+.menu-with-submenu.active .mobile-dropdown-icon:after {
+  transform: rotate(-135deg);
+}
+
+/* Улучшенные стили для подменю */
+.submenu {
+  padding-left: 20px;
+  display: none;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease;
+  opacity: 0;
+}
+
+.submenu.active {
+  display: block;
+  max-height: 300px; /* Достаточная высота для всех элементов подменю */
+  opacity: 1;
+}
+
+.submenu-link {
+  font-size: 18px;
+  color: #ffffff;
+  text-decoration: none;
+  display: block;
+  padding: 10px 0;
+  transition: all 0.2s ease;
+  border-left: 2px solid transparent;
+  padding-left: 10px;
+}
+
+.submenu-link:hover {
+  border-left: 2px solid #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding-left: 15px;
+}
+
+#header-desktop {
+  position: fixed;
+  width: 100%;
+  left: 0;
+  top: 0;
+  z-index: 990;
+  height: 76px;
+  background-color: var(--background-dark-grey);
+}
+
+#header-desktop .header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 15px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.logo-block {
+  width: 200px;
+  height: 60px;
+  background-color: var(--background-medium-grey);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-block img {
+  width: 76px;
+  height: auto;
+}
+
+.nav-block {
+  width: 736px;
+  height: 60px;
+  background-color: var(--background-medium-grey);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  gap: 4px;
+}
+
+.nav-button {
+  flex: 1;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  background-color: var(--background-dark-grey);
+  font-size: 20px;
+  font-family: 'Roboto', Arial, sans-serif;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.1s ease-in-out;
+  position: relative;
+}
+
+.nav-button:hover {
+  background-color: #434443; /* Need a variable for this slightly darker grey */
+}
+
+/* Индикатор выпадающего меню */
+.nav-button-dropdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Меню */
+.nav-button .dropdown-menu {
+  position: absolute; 
+  top: calc(100% + 12px); 
+  left: 50%;
+  background-color: var(--background-medium-grey); 
+  box-shadow: 0 5px 15px var(--shadow-dark-20);
+  display: block; 
+  visibility: hidden; 
+  opacity: 0;
+  z-index: 1090; 
+  padding: 10px 10px;
+  border-radius: 5px;
+  text-align: center; 
+  transform: translateX(-50%) translateY(-5px); 
+  transition: opacity 0.2s ease, 
+              visibility 0s linear 1.2s, /* Задержка 1 секунда перед скрытием */
+              transform 0.2s ease;
+}
+
+/* Показ меню при наведении на кнопку */
+.nav-button:hover .dropdown-menu {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(-50%) translateY(0); 
+  transition-delay: 0s;
+  pointer-events: auto;
+}
+
+/* Дополнительное правило для поддержания видимости при наведении на меню */
+.dropdown-menu:hover {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+  pointer-events: auto;
+  transition-delay: 0s;
+}
+
+/* Стрелка/уголок меню */
+.dropdown-menu-corner {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  background-color: var(--background-medium-grey);
+  transform: translateX(-50%) rotate(45deg);
+  z-index: -1;
+}
+
+/* Оформление списка */
+.dropdown-menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.dropdown-menu-item {
+  /* У Tilda часто нет отступов между li, отступы у ссылок */
+}
+
+.dropdown-menu-link {
+  display: block;
+  padding: 6px 6px;
+  color: #d4d4d4; /* Need a variable for this light grey text */
+  text-decoration: none;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 14px; 
+  font-weight: 400;
+  transition: color 0.2s ease, background-color 0.2s ease;
+  text-align: center;
+  line-height: 1.4; 
+  border-radius: 3px;
+}
+
+.dropdown-menu-link:hover {
+  color: var(--color-white);
+}
+
+.phone-button {
+  width: 216px;
+  height: 60px;
+  background-color: var(--accent-green);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  font-size: 20px;
+  font-family: 'Roboto', Arial, sans-serif;
+  text-decoration: none;
+}
+
+@media screen and (max-width: 1199px) {
+  #header-desktop .header-container {
+      max-width: 960px;
+  }
+  
+  .nav-block {
+      width: 516px;
+  }
+}
+
+@media screen and (max-width: 959px) {
+  #header-desktop {
+      display: none;
+  }
+  .logo-img img{
+      height: 100%;
+      width: auto;
+  }
+}

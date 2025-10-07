@@ -1,0 +1,120 @@
+
+<header class="header">
+    <!-- Десктопная версия -->
+    <div id="header-desktop">
+        <div class="header-container">
+            <a href="/home" class="logo-block">
+                <img src="/assets/images/icons/logo.svg" alt="Логотип">
+            </a>
+            <div class="nav-block">
+                <a href="#services" target="_blank" class="nav-button" style="color: #fff;">Электромонтажные работы и пожарная безопасность </a>
+            </div>
+            <a href="tel:+73822607860" class="phone-button" style="color: #fff;">+7 (3822) 66-66-66</a>
+        </div>
+    </div>
+
+    <!-- Мобильная версия -->
+    <div class="header-container">
+        <!-- Логотип -->
+        <a href="/" class="logo-container">
+            <img src="/assets/images/icons/logo.svg" alt="Логотип"
+                class="logo-img">
+        </a>
+        
+        
+        <!-- Кнопка мобильного меню -->
+        <button class="mobile-menu-btn">
+            <img src="https://static.tildacdn.com/tild6639-3065-4136-b939-666139346666/align-right.svg" alt="Меню"
+                class="mobile-menu-icon">
+        </button>
+    </div>
+</header>
+
+<!-- Мобильное меню -->
+<div class="mobile-menu">
+    <button class="mobile-menu-close"></button>
+    <div class="mobile-menu-links">
+        <a href="/home" class="mobile-menu-link">Главная</a>
+        
+        <a href="#services" target="_blank" class="mobile-menu-link" style="color: white;">Электромонтажные работы и пожарная безопасность</a>                
+        <a href="tel:+73822666666" class="call-button">Позвонить</a>
+    </div>
+</div>
+
+
+<!-- Оверлей для мобильного меню -->
+<div class="mobile-menu-overlay"></div>
+
+<script nonce="{{ csp_nonce }}">
+    document.addEventListener('DOMContentLoaded', function() {
+    const dropdownButtons = document.querySelectorAll('.nav-button');
+    
+    dropdownButtons.forEach(button => {
+        const dropdown = button.querySelector('.dropdown-menu');
+        if (!dropdown) return; // Skip if dropdown doesn't exist
+        
+        let hideTimeout;
+        
+        button.addEventListener('mouseenter', () => {
+            clearTimeout(hideTimeout);
+            dropdown.style.visibility = 'visible';
+            dropdown.style.opacity = '1';
+            dropdown.style.transform = 'translateX(-50%) translateY(0)';
+            dropdown.style.transitionDelay = '0s';
+        });
+        
+        button.addEventListener('mouseleave', () => {
+            hideTimeout = setTimeout(() => {
+                dropdown.style.visibility = 'hidden';
+                dropdown.style.opacity = '0';
+                dropdown.style.transform = 'translateX(-50%) translateY(-5px)';
+            }, 1000); // 1 секунда задержки
+        });
+    });
+});
+    document.addEventListener('DOMContentLoaded', function () {
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const mobileMenuClose = document.querySelector('.mobile-menu-close');
+        const mobileMenuOverlay = document.querySelector('.mobile-menu-overlay');
+        const submenuTriggers = document.querySelectorAll('.menu-with-submenu');
+
+        if (mobileMenuBtn && mobileMenu && mobileMenuClose && mobileMenuOverlay) {
+            const openMobileMenu = () => {
+            mobileMenu.classList.add('active');
+                mobileMenuOverlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            };
+            const closeMobileMenu = () => {
+                mobileMenu.classList.remove('active');
+                mobileMenuOverlay.classList.remove('active');
+                document.body.style.overflow = '';
+                submenuTriggers.forEach(trigger => trigger.classList.remove('active'));
+                document.querySelectorAll('.submenu.active').forEach(submenu => submenu.classList.remove('active'));
+            };
+
+            mobileMenuBtn.addEventListener('click', openMobileMenu);
+            mobileMenuClose.addEventListener('click', closeMobileMenu);
+            mobileMenuOverlay.addEventListener('click', closeMobileMenu);
+
+            window.addEventListener('resize', () => {
+                if (window.innerWidth >= 960 && mobileMenu.classList.contains('active')) {
+                    closeMobileMenu();
+                }
+            });
+        }
+
+        if (submenuTriggers.length > 0) {
+            submenuTriggers.forEach(trigger => {
+                trigger.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const isActive = trigger.classList.toggle('active');
+                    const submenu = trigger.nextElementSibling;
+                    if (submenu && submenu.classList.contains('submenu')) {
+                        submenu.classList.toggle('active', isActive);
+                    }
+                });
+            });
+        }
+    });
+</script>

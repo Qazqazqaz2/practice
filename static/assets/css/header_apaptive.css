@@ -1,0 +1,250 @@
+#header-desktop {
+    position: fixed;
+    width: 100%;
+    left: 0;
+    top: 0;
+    z-index: 990;
+    height: 76px;
+    background-color: var(--background-dark-grey);
+}
+
+#header-desktop .header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 8px 15px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.logo-block {
+    width: 200px;
+    height: 60px;
+    background-color: var(--background-medium-grey);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-block img {
+    width: 112px;
+    height: auto;
+}
+
+.nav-block {
+    width: 736px;
+    height: 60px;
+    background-color: var(--background-medium-grey);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding: 4px;
+    gap: 4px;
+}
+
+.nav-button {
+    flex: 1;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-white);
+    background-color: var(--background-dark-grey);
+    font-size: 20px;
+    font-family: 'Roboto', Arial, sans-serif;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.1s ease-in-out;
+    position: relative;
+}
+
+.nav-button:hover {
+    background-color: #434443; /* Need a variable for this slightly darker grey */
+}
+
+/* Индикатор выпадающего меню */
+.nav-button-dropdown {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* Меню */
+.nav-button .dropdown-menu {
+    position: absolute; 
+    top: calc(100% + 12px); 
+    left: 50%;
+    background-color: var(--background-medium-grey); 
+    box-shadow: 0 5px 15px var(--shadow-dark-20);
+    display: block; 
+    visibility: hidden; 
+    opacity: 0;
+    z-index: 1090; 
+    padding: 10px 10px;
+    border-radius: 5px;
+    text-align: center; 
+    transform: translateX(-50%) translateY(-5px); 
+    transition: opacity 0.2s ease, 
+                visibility 0s linear 1.2s, /* Задержка 1 секунда перед скрытием */
+                transform 0.2s ease;
+}
+
+/* Показ меню при наведении на кнопку */
+.nav-button:hover .dropdown-menu {
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(-50%) translateY(0); 
+    transition-delay: 0s;
+    pointer-events: auto;
+}
+
+/* Дополнительное правило для поддержания видимости при наведении на меню */
+.dropdown-menu:hover {
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+    pointer-events: auto;
+    transition-delay: 0s;
+}
+
+/* Стрелка/уголок меню */
+.dropdown-menu-corner {
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    width: 12px;
+    height: 12px;
+    background-color: var(--background-medium-grey);
+    transform: translateX(-50%) rotate(45deg);
+    z-index: -1;
+}
+
+/* Оформление списка */
+.dropdown-menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.dropdown-menu-item {
+    /* У Tilda часто нет отступов между li, отступы у ссылок */
+}
+
+.dropdown-menu-link {
+    display: block;
+    padding: 6px 6px;
+    color: #d4d4d4; /* Need a variable for this light grey text */
+    text-decoration: none;
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 14px; 
+    font-weight: 400;
+    transition: color 0.2s ease, background-color 0.2s ease;
+    text-align: center;
+    line-height: 1.4; 
+    border-radius: 3px;
+}
+
+.dropdown-menu-link:hover {
+    color: var(--color-white);
+}
+
+.phone-button {
+    width: 216px;
+    height: 60px;
+    background-color: var(--accent-green);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-white);
+    font-size: 20px;
+    font-family: 'Roboto', Arial, sans-serif;
+    text-decoration: none;
+}
+
+@media screen and (max-width: 1199px) {
+    #header-desktop .header-container {
+        max-width: 1199px;
+    }
+    
+    .nav-block {
+        width: 516px;
+    }
+}
+
+@media screen and (max-width: 959px) {
+    #header-desktop {
+        display: none;
+    }
+    .logo-img img{
+        width: 80px;
+        height: auto;
+        margin-right: 10px;
+    }
+}
+
+    /* Стили для мобильных индикаторов выпадающего списка */
+    .menu-with-submenu {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .mobile-dropdown-icon {
+        width: 12px;
+        height: 12px;
+        display: inline-block;
+        position: relative;
+        margin-right: 5px;
+    }
+    
+    .mobile-dropdown-icon:after {
+        content: '';
+        width: 8px;
+        height: 8px;
+        border-right: 2px solid #fff;
+        border-bottom: 2px solid #fff;
+        display: inline-block;
+        transform: rotate(45deg);
+        transition: transform 0.3s ease;
+    }
+    
+    .menu-with-submenu.active .mobile-dropdown-icon:after {
+        transform: rotate(-135deg);
+    }
+    
+    /* Улучшенные стили для подменю */
+    .submenu {
+        padding-left: 20px;
+        display: none;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease;
+        opacity: 0;
+    }
+    
+    .submenu.active {
+        display: block;
+        max-height: 300px; /* Достаточная высота для всех элементов подменю */
+        opacity: 1;
+    }
+    
+    .submenu-link {
+        font-size: 18px;
+        color: #ffffff;
+        text-decoration: none;
+        display: block;
+        padding: 10px 0;
+        transition: all 0.2s ease;
+        border-left: 2px solid transparent;
+        padding-left: 10px;
+    }
+    
+    .submenu-link:hover {
+        border-left: 2px solid #ffffff;
+        background-color: rgba(255, 255, 255, 0.1);
+        padding-left: 15px;
+    }

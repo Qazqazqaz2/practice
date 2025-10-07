@@ -1,0 +1,589 @@
+.docs-page {
+    margin-top: 76px;
+    background-color: var(--background-dark-grey);
+    min-height: calc(100vh - 76px);
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    overflow-x: hidden; /* Предотвращаем горизонтальную прокрутку */
+}
+
+@media screen and (max-width: 959px) {
+    .docs-page {
+        margin-top: 61px;
+        min-height: calc(100vh - 61px);
+    }
+}
+
+/* Верхний блок */
+.docs-hero {
+    background-color: var(--background-dark-grey);
+    padding: 120px 15px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.docs-title {
+    color: var(--color-white);
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.35;
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+/* Контейнер для документов */
+.docs-container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+/* Группы документов */
+.docs-group {
+    flex: 0 0 calc(50% - 20px);
+    display: flex;
+    flex-direction: column;
+    row-gap: 12px;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+/* Заголовки и текст */
+.docs-elem-title {
+    color: var(--color-white);
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+    margin-bottom: 10px;
+}
+
+.docs-elem-text, .docs-elem-link {
+    color: var(--color-white);
+    /* opacity: 0.7; */
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+    margin-bottom: 0;
+}
+
+.docs-elem-link, .docs-elem-link:visited {
+    color: var(--accent-green-lighter);
+    text-decoration: underline;
+}
+
+.docs-elem-link:hover {
+    opacity: 1;
+}
+
+/* Навигационные блоки */
+.docs-nav-container {
+    background-color: var(--background-dark-grey);
+    padding: 20px;
+    width: 100%;
+}
+
+.docs-nav-inner {
+    background-color: var(--background-dark-grey);
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.docs-nav-block {
+    flex: 1;
+    height: 120px;
+    background-color: var(--background-medium-grey);
+    border-radius: 32px;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.docs-nav-block a {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px 40px;
+    text-decoration: none;
+}
+
+.docs-nav-label {
+    font-size: 14px;
+    color: var(--color-white);
+    opacity: 0.5;
+    margin-bottom: 8px;
+}
+
+.docs-nav-title {
+    color: var(--color-white) !important;
+    line-height: 1.3 !important;
+    font-weight: 600 !important;
+}
+
+
+
+/* Адаптивная верстка */
+@media screen and (max-width: 1199px) {
+    .docs-group {
+        flex: 0 0 calc(50% - 20px);
+    }
+    .structure-nav-container, .structure-hero{
+        max-width: 960px;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 959px) {
+    .docs-title {
+        font-size: 32px;
+        max-width: 90%;
+    }
+    .t396__artboard{
+        margin: 0 auto;
+    }
+    .docs-container {
+        flex-direction: column;
+    }
+
+    
+    .docs-group {
+        flex: 0 0 100%;
+    }
+    
+    .docs-nav-inner {
+        flex-direction: column;
+    }
+    
+    .docs-nav-block {
+        width: 100%;
+    }
+    
+    /* Показываем мобильную навигацию */
+    .mobile-only-nav {
+        display: block;
+    }
+    
+    /* Скрываем десктопную навигацию */
+    .docs-nav-container {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 639px) {
+    .docs-title {
+        font-size: 28px;
+    }
+    
+    .docs-elem-title {
+        font-size: 15px !important;
+    }
+    
+    .docs-elem-text, .docs-elem-link {
+        font-size: 15px !important;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .docs-title {
+        font-size: 24px;
+    }
+}
+
+/* Стили для Tilda-блоков мобильной навигации */
+.t396__artboard {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 360px;
+    background-color: var(--background-dark-grey);
+    overflow-x: hidden;
+    padding-bottom: 20px;
+}
+
+.t396__elem {
+    position: relative !important;
+    margin-bottom: 20px;
+}
+
+.t396__elem[data-elem-type="shape"] {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 120px;
+    margin-bottom: 20px;
+}
+
+.t396__elem[data-elem-type="text"] {
+    width: 100%;
+    max-width: calc(100% - 40px);
+    margin: 0 20px;
+    top: auto !important;
+    left: auto !important;
+}
+
+.t396__elem[data-elem-type="text"] .tn-atom {
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+.tn-atom {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-width: 0px;
+    border-style: solid;
+}
+
+.js-click-block {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.js-click-block:active {
+    transform: scale(0.98);
+}
+
+@media screen and (max-width: 959px) {
+    /* Показываем мобильную навигацию */
+    .mobile-only-nav {
+        display: block;
+    }
+    
+    /* Скрываем десктопную навигацию */
+    .docs-nav-container {
+        display: none;
+    }
+    
+    
+    .mobile-nav-btn, 
+    .t396__elem[data-elem-type="shape"] {
+        width: 100%;
+        max-width: 100%;
+        left: 0 !important;
+        right: 0 !important;
+        margin: 0 auto !important;
+    }
+    
+    .mobile-nav-label, 
+    .mobile-nav-title,
+    .t396__elem[data-elem-type="text"] {
+        left: 20px !important;
+        right: 20px !important;
+        width: auto !important;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="width: 580px"] {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+    }
+}
+
+@media screen and (max-width: 639px) {
+    .t396__elem[data-elem-type="shape"] {
+        width: 460px;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="width: 580px"] {
+        width: 420px;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .t396__elem[data-elem-type="shape"] {
+        width: 340px;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="width: 580px"] {
+        width: 300px;
+    }
+    
+    .t396__elem[data-elem-type="text"] .tn-atom {
+        font-size: 18px;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="top: 20px"] .tn-atom,
+    .t396__elem[data-elem-type="text"][style*="top: 160px"] .tn-atom,
+    .t396__elem[data-elem-type="text"][style*="top: 200px"] .tn-atom {
+        font-size: 12px !important;
+    }
+    
+    /* Еще больше пространства для текста */
+    .t396__elem[data-elem-type="shape"][style*="top: 140px"],
+    .t396__elem[data-elem-type="shape"][style*="top: 180px"] {
+        top: 200px !important;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="top: 160px"],
+    .t396__elem[data-elem-type="text"][style*="top: 200px"] {
+        top: 220px !important;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="top: 188px"],
+    .t396__elem[data-elem-type="text"][style*="top: 228px"] {
+        top: 248px !important;
+    }
+}
+
+/* Скрываем мобильную навигацию на десктопе */
+.mobile-only-nav {
+    display: none;
+}
+
+/* Стили для Tilda-блоков */
+.t396__artboard {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    background-color: var(--background-dark-grey);
+    overflow-x: hidden; /* Предотвращаем горизонтальную прокрутку */
+    box-sizing: border-box;
+}
+
+.t396__elem {
+    position: absolute;
+}
+
+.tn-atom {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-width: 0px;
+    border-style: solid;
+}
+
+.js-click-block {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.js-click-block:active {
+    transform: scale(0.98);
+}
+
+@media screen and (max-width: 959px) {
+    /* Показываем мобильную навигацию */
+    .mobile-only-nav {
+        display: block;
+    }
+    
+    /* Скрываем десктопную навигацию */
+    .docs-nav-container {
+        display: none;
+    }
+    
+
+    
+    .mobile-nav-btn, 
+    .t396__elem[data-elem-type="shape"] {
+        width: 100%;
+        max-width: 100%;
+        left: 0 !important;
+        right: 0 !important;
+        margin: 0 auto !important;
+    }
+    
+    .mobile-nav-label, 
+    .mobile-nav-title,
+    .t396__elem[data-elem-type="text"] {
+        left: 20px !important;
+        right: 20px !important;
+        width: auto !important;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="width: 580px"] {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+    }
+}
+
+@media screen and (max-width: 639px) {
+    .t396__elem[data-elem-type="shape"] {
+        width: 460px;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="width: 580px"] {
+        width: 420px;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .t396__elem[data-elem-type="shape"] {
+        width: 340px;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="width: 580px"] {
+        width: 300px;
+    }
+    
+    .t396__elem[data-elem-type="text"] .tn-atom {
+        font-size: 18px;
+    }
+    
+    .t396__elem[data-elem-type="text"][style*="top: 20px"] .tn-atom,
+    .t396__elem[data-elem-type="text"][style*="top: 160px"] .tn-atom {
+        font-size: 12px;
+    }
+}
+
+/* Дополнительные стили для мобильной навигации */
+.mobile-nav-label, .mobile-nav-title {
+    position: relative;
+    z-index: 2;
+}
+
+.mobile-nav-label {
+    margin-bottom: 0 !important;
+}
+
+.mobile-nav-title {
+    margin-bottom: 30px !important;
+}
+
+/* Стили для центрирования на мобильных устройствах */
+@media screen and (max-width: 767px) {
+    .t396__elem[data-elem-type="shape"] {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .mobile-nav-label, .mobile-nav-title {
+        position: static !important;
+        text-align: center;
+        width: 100% !important;
+        left: 0 !important;
+        top: auto !important;
+    }
+    
+    .mobile-nav-label {
+        margin-bottom: 5px !important;
+    }
+    
+    .mobile-nav-title {
+        margin-bottom: 0 !important;
+    }
+    
+    .mobile-nav-label .tn-atom, 
+    .mobile-nav-title .tn-atom {
+        text-align: center !important;
+        padding: 0 10px;
+    }
+}
+
+.structure-nav-container {
+    background-color: var(--background-dark-grey);
+    padding: 0 20px 20px;
+    width: 100%;
+}
+
+.structure-nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.structure-nav-block {
+    flex: 1;
+    height: 120px;
+    background-color: var(--background-medium-grey);
+    border-radius: 32px;
+    position: relative;
+}
+
+.structure-nav-block a {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px 40px;
+    text-decoration: none;
+}
+
+.structure-nav-label {
+    font-size: 14px;
+    color: var(--color-white);
+    opacity: 0.5;
+    margin-bottom: 8px;
+}
+
+.structure-nav-title {
+    font-size: 20px;
+    color: var(--color-white);
+    line-height: 1.3;
+    font-weight: 600;
+}
+
+/* Адаптивная верстка */
+@media screen and (max-width: 1199px) {
+    .structure-title {
+        max-width: 90%;
+    }
+}
+
+@media screen and (max-width: 959px) {
+    .structure-title {
+        font-size: 32px;
+    }
+    
+    .structure-nav-inner {
+        flex-direction: column;
+    }
+    
+    .structure-nav-block {
+        width: 100%;
+    }
+    
+    /* Показываем мобильную навигацию */
+    .mobile-only-nav {
+        display: block;
+    }
+    
+    /* Скрываем десктопную навигацию */
+    .structure-nav-container {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 639px) {
+    .structure-title {
+        font-size: 28px;
+    }
+    
+    .structure-elem-title {
+        font-size: 18px;
+    }
+    
+    .structure-elem-text, .structure-elem-link {
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .structure-title {
+        font-size: 24px;
+    }
+    
+    .structure-nav-title {
+        font-size: 18px;
+    }
+} 
